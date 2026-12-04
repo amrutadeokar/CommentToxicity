@@ -3,261 +3,445 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv = "X-UA-Compatible" content = "IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CLARUS</title>
+    <title>CLARUS | Social Feed</title>
+
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style2.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
+
 <body>
-    <header class = "title">
-        <div class="logo-container">
-            <img src="{{ url_for('static', filename='images/photo.jpg') }}" alt="Logo" class="logo">
-            <h1>CLARUS</h1>
+
+    <!-- Header -->
+    <header class="top-header">
+        <a href="#" class="brand">
+            <img src="{{ url_for('static', filename='images/photo.jpg') }}" alt="CLARUS Logo">
+            <span>CLARUS</span>
+        </a>
+
+        <div class="header-tagline">A space for meaningful conversations.</div>
+
+        <div class="header-profile">
+            <ion-icon name="person-circle-outline"></ion-icon>
         </div>
     </header>
-    <section>
-        
-            
-        <h3>thebohogirl</h3>
-        <h4>mostlysane</h4>
-        <h5>bhuvanbam</h5>
-    
-        <div class="left-bar">
-            <div class="icon-container"><ion-icon name="home"></ion-icon><span>Home</span></div>
-            <div class="icon-container"><ion-icon name="search"></ion-icon><span>Search</span></div>
-            <div class="icon-container"><ion-icon name="timer"></ion-icon><span>Explore</span></div>
-            <div class="icon-container"><ion-icon name="chatbox"></ion-icon><span>Messages</span></div>
-            <div class="icon-container"><ion-icon name="videocam"></ion-icon><span>Reels</span></div>
-            <div class="icon-container"><ion-icon name="notifications"></ion-icon><span>Notification</span></div>
-            <div class="icon-container"><ion-icon name="settings"></ion-icon><span>Settings</span></div>
-    
-            <div class="bottom-icons">
-                <div class="icon-container"><ion-icon name="reorder-three"></ion-icon><span>More</span></div>
-                <div class="icon-container"><ion-icon name="person-circle" class="profile-icon"></ion-icon><span>Profile</span></div>
-            </div>
-        </div>
-            
-            <!-- Post 1 -->
-        <div>
-            <div class="Profilephoto1">
-                <img src="{{ url_for('static', filename='images/profilelogo1.jpg') }}">
-            </div>
-            <div class="Postedphoto1">
-                <img src="{{ url_for('static', filename='images/Postedphoto1.jpg') }}" alt="Posted Photo">
-            </div>
-            <div class="Postedphotoicon first-instance">
-                <div class="Postedicon-container"><ion-icon name="heart"></ion-icon><span id="likeCount">0 likes</span></div>
-                <div class="Postedicon-container"><ion-icon name="chatbubble"></ion-icon></div>
-                <div class="Postedicon-container"><ion-icon name="share-social"></ion-icon></div>
 
-                <div class="comments-list"></div>
+    <section class="main-layout">
 
-                <div class="Comment-box">
-                    <form id="commentForm">
-                        <h2>Comment</h2>
-                        <div class="input-box">
-                            <span class="icon"><ion-icon name="mail"></ion-icon></span>
-                            <input type="text" name="comment" required placeholder="Enter Your Comment">
-                        </div>
-                        <button type="submit">Submit</button>
-                    </form>
-                    <div id="predictionResult" style="margin-top: 20px; font-weight: bold;"></div>
+        <!-- Sidebar -->
+        <aside class="left-bar">
+            <div class="sidebar-heading">MENU</div>
+
+            <a href="#" class="icon-container active">
+                <ion-icon name="home"></ion-icon>
+                <span>Home</span>
+            </a>
+
+            <a href="#" class="icon-container">
+                <ion-icon name="search-outline"></ion-icon>
+                <span>Search</span>
+            </a>
+
+            <a href="#" class="icon-container">
+                <ion-icon name="compass-outline"></ion-icon>
+                <span>Explore</span>
+            </a>
+
+            <a href="#" class="icon-container">
+                <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+                <span>Messages</span>
+            </a>
+
+            <a href="#" class="icon-container">
+                <ion-icon name="videocam-outline"></ion-icon>
+                <span>Reels</span>
+            </a>
+
+            <a href="#" class="icon-container">
+                <ion-icon name="notifications-outline"></ion-icon>
+                <span>Notifications</span>
+            </a>
+
+            <a href="#" class="icon-container">
+                <ion-icon name="settings-outline"></ion-icon>
+                <span>Settings</span>
+            </a>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="icon-container">
+                    <ion-icon name="reorder-three-outline"></ion-icon>
+                    <span>More</span>
+                </a>
+
+                <a href="#" class="icon-container">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+            </div>
+
+            <div class="sidebar-note">
+                <span class="note-icon">✦</span>
+                <p>Keep conversations kind. Make every interaction count.</p>
+            </div>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="feed">
+
+            <div class="feed-heading">
+                <div>
+                    <span class="eyebrow">YOUR COMMUNITY</span>
+                    <h1>Explore your feed<span>.</span></h1>
+                    <p>Share thoughts, connect and spread positivity.</p>
                 </div>
-                
+                <div class="feed-decoration">✦</div>
             </div>
-        </div>
-            
-            <!-- Post 2 -->
-        <div>
-            <div class="Profilephoto2">
-                <img src="{{ url_for('static', filename='images/profilelogo2.jpg') }}">
-            </div>
-            <div class="Postedphoto2">
-                <img src="{{ url_for('static', filename='images/Postedphoto2.jpg') }}" alt="Posted Photo">
-            </div>
-            <div class="Postedphotoicon second-instance">
-                <div class="Postedicon-container"><ion-icon name="heart"></ion-icon><span id="likeCount">0 likes</span></div>
-                <div class="Postedicon-container"><ion-icon name="chatbubble"></ion-icon></div>
-                <div class="Postedicon-container"><ion-icon name="share-social"></ion-icon></div>
 
-                <div class="comments-list"></div>
+            <!-- POST 1 -->
+            <article class="post-card">
 
-                <div class="Comment-box">
-                    <form id="commentForm">
-                        <h2>Comment</h2>
-                        <div class="input-box">
-                            <span class="icon"><ion-icon name="mail"></ion-icon></span>
-                            <input type="text" name="comment" required placeholder="Enter Your Comment">
+                <div class="post-header">
+                    <div class="post-user">
+                        <img src="{{ url_for('static', filename='images/profilelogo1.jpg') }}" alt="Profile">
+                        <div>
+                            <h3>thebohogirl</h3>
+                            <span>Community member</span>
                         </div>
-                        <button type="submit">Submit</button>
-                    </form>
-                    <div id="predictionResult" style="margin-top: 20px; font-weight: bold;"></div>
+                    </div>
+                    <ion-icon name="ellipsis-horizontal" class="more-icon"></ion-icon>
                 </div>
-                
-            </div>
-        </div>
-            
-        <!-- Post 3 -->
-        <div>
-            <div class="Profilephoto3">
-                <img src="{{ url_for('static', filename='images/profilelogo3.jpg') }}">
-            </div>
-            <div class="Postedphoto3">
-                <img src="{{ url_for('static', filename='images/Postedphoto3.jpg') }}" alt="Posted Photo">
-            </div>
-            <div class="Postedphotoicon third-instance">
-                <div class="Postedicon-container"><ion-icon name="heart"></ion-icon><span id="likeCount">0 likes</span></div>
-                <div class="Postedicon-container"><ion-icon name="chatbubble"></ion-icon></div>
-                <div class="Postedicon-container"><ion-icon name="share-social"></ion-icon></div>
 
-                <div class="comments-list"></div>
+                <div class="post-image">
+                    <img src="{{ url_for('static', filename='images/Postedphoto1.jpg') }}" alt="Posted Photo">
+                </div>
 
-                <div class="Comment-box">
-                    <form id="commentForm">
-                        <h2>Comment</h2>
-                        <div class="input-box">
-                            <span class="icon"><ion-icon name="mail"></ion-icon></span>
-                            <input type="text" name="comment" required placeholder="Enter Your Comment">
+                <div class="Postedphotoicon first-instance">
+
+                    <div class="post-actions">
+                        <div class="action-group">
+                            <div class="Postedicon-container">
+                                <ion-icon name="heart"></ion-icon>
+                                <span id="likeCount">0 likes</span>
+                            </div>
+                            <div class="Postedicon-container">
+                                <ion-icon name="chatbubble-outline"></ion-icon>
+                            </div>
+                            <div class="Postedicon-container">
+                                <ion-icon name="share-social-outline"></ion-icon>
+                            </div>
                         </div>
-                        <button type="submit">Submit</button>
-                    </form>
-                    <div id="predictionResult" style="margin-top: 20px; font-weight: bold;"></div>
+                        <ion-icon name="bookmark-outline" class="bookmark-icon"></ion-icon>
+                    </div>
+
+                    <div class="comments-list"></div>
+
+                    <div class="Comment-box">
+                        <form id="commentForm">
+                            <h2>Join the conversation</h2>
+                            <p class="comment-subtitle">Keep it thoughtful and respectful.</p>
+
+                            <div class="input-box">
+                                <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+                                <input type="text" name="comment" required placeholder="Write your comment...">
+                            </div>
+
+                            <button type="submit">Post comment <ion-icon name="arrow-forward-outline"></ion-icon></button>
+                        </form>
+                        <div id="predictionResult"></div>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- POST 2 -->
+            <article class="post-card">
+
+                <div class="post-header">
+                    <div class="post-user">
+                        <img src="{{ url_for('static', filename='images/profilelogo2.jpg') }}" alt="Profile">
+                        <div>
+                            <h3>mostlysane</h3>
+                            <span>Community member</span>
+                        </div>
+                    </div>
+                    <ion-icon name="ellipsis-horizontal" class="more-icon"></ion-icon>
+                </div>
+
+                <div class="post-image">
+                    <img src="{{ url_for('static', filename='images/Postedphoto2.jpg') }}" alt="Posted Photo">
+                </div>
+
+                <div class="Postedphotoicon second-instance">
+
+                    <div class="post-actions">
+                        <div class="action-group">
+                            <div class="Postedicon-container">
+                                <ion-icon name="heart"></ion-icon>
+                                <span id="likeCount">0 likes</span>
+                            </div>
+                            <div class="Postedicon-container">
+                                <ion-icon name="chatbubble-outline"></ion-icon>
+                            </div>
+                            <div class="Postedicon-container">
+                                <ion-icon name="share-social-outline"></ion-icon>
+                            </div>
+                        </div>
+                        <ion-icon name="bookmark-outline" class="bookmark-icon"></ion-icon>
+                    </div>
+
+                    <div class="comments-list"></div>
+
+                    <div class="Comment-box">
+                        <form id="commentForm">
+                            <h2>Join the conversation</h2>
+                            <p class="comment-subtitle">Keep it thoughtful and respectful.</p>
+
+                            <div class="input-box">
+                                <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+                                <input type="text" name="comment" required placeholder="Write your comment...">
+                            </div>
+
+                            <button type="submit">Post comment <ion-icon name="arrow-forward-outline"></ion-icon></button>
+                        </form>
+                        <div id="predictionResult"></div>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- POST 3 -->
+            <article class="post-card">
+
+                <div class="post-header">
+                    <div class="post-user">
+                        <img src="{{ url_for('static', filename='images/profilelogo3.jpg') }}" alt="Profile">
+                        <div>
+                            <h3>bhuvanbam</h3>
+                            <span>Community member</span>
+                        </div>
+                    </div>
+                    <ion-icon name="ellipsis-horizontal" class="more-icon"></ion-icon>
+                </div>
+
+                <div class="post-image">
+                    <img src="{{ url_for('static', filename='images/Postedphoto3.jpg') }}" alt="Posted Photo">
+                </div>
+
+                <div class="Postedphotoicon third-instance">
+
+                    <div class="post-actions">
+                        <div class="action-group">
+                            <div class="Postedicon-container">
+                                <ion-icon name="heart"></ion-icon>
+                                <span id="likeCount">0 likes</span>
+                            </div>
+                            <div class="Postedicon-container">
+                                <ion-icon name="chatbubble-outline"></ion-icon>
+                            </div>
+                            <div class="Postedicon-container">
+                                <ion-icon name="share-social-outline"></ion-icon>
+                            </div>
+                        </div>
+                        <ion-icon name="bookmark-outline" class="bookmark-icon"></ion-icon>
+                    </div>
+
+                    <div class="comments-list"></div>
+
+                    <div class="Comment-box">
+                        <form id="commentForm">
+                            <h2>Join the conversation</h2>
+                            <p class="comment-subtitle">Keep it thoughtful and respectful.</p>
+
+                            <div class="input-box">
+                                <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+                                <input type="text" name="comment" required placeholder="Write your comment...">
+                            </div>
+
+                            <button type="submit">Post comment <ion-icon name="arrow-forward-outline"></ion-icon></button>
+                        </form>
+                        <div id="predictionResult"></div>
+                    </div>
+
+                </div>
+            </article>
+
+            <footer class="feed-footer">
+                Made with care at <strong>CLARUS</strong> <span>✦</span>
+            </footer>
+
+        </main>
+
+        <!-- Right panel -->
+        <aside class="right-panel">
+            <div class="welcome-card">
+                <div class="welcome-symbol">✦</div>
+                <span class="eyebrow">WELCOME TO CLARUS</span>
+                <h2>Good conversations start with kindness.</h2>
+                <p>Express yourself freely while helping create a respectful online community.</p>
+            </div>
+
+            <div class="guidelines-card">
+                <h3>Community guidelines</h3>
+                <div class="guideline">
+                    <span>01</span>
+                    <p>Be respectful to everyone.</p>
+                </div>
+                <div class="guideline">
+                    <span>02</span>
+                    <p>Think before you comment.</p>
+                </div>
+                <div class="guideline">
+                    <span>03</span>
+                    <p>Make the internet a kinder place.</p>
                 </div>
             </div>
-        </div>
-            
-            <!-- Pop-up Modal -->
-        <div id="popupModal" class="modal">
-            <div class="modal-content">
-                <span class="close">&times;</span>
-                <p id="popupMessage"></p>
-                <button type="button">OK</button>
+
+            <div class="quote-card">
+                <span>“</span>
+                <p>Your words have power. Use them to build, not break.</p>
             </div>
-        </div>
+        </aside>
+
     </section>
-    
-        <!-- <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script> -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/ionicons/7.1.0/ionicons.min.js"></script>
 
-
-        <script>
-   document.addEventListener("DOMContentLoaded", function () {
-    // Handle comment submission for all forms
-    document.querySelectorAll(".Comment-box form").forEach(form => {
-        form.addEventListener("submit", async function (event) {
-            event.preventDefault();
-            const commentInput = this.querySelector("input[name='comment']");
-            const commentText = commentInput.value;
-            const predictionResult = this.parentElement.querySelector("#predictionResult");
-
-            try {
-                const response = await fetch('/predict', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ text: commentText })
-                });
-
-                const data = await response.json();
-
-                // Show the popup based on the result
-                if (data.status === 'error') {
-                    showPopup(data.message, "error");
-                } else if (data.status === 'success') {
-                    displayComment(commentText, this);
-                    showPopup(data.message, "success");
-                }
-            } catch (error) {
-                showPopup(`Error: ${error.message}`, "error");
-            }
-        });
-    });
-    
-
-    // Handle like buttons for all posts
-    document.querySelectorAll(".Postedphotoicon").forEach(post => {
-        const likeButton = post.querySelector("ion-icon[name='heart']");
-        const likeCount = post.querySelector("span[id='likeCount']");
-        let count = 0;
-
-        likeButton.addEventListener("click", function () {
-            count++;
-            likeCount.textContent = count === 1 ? `${count} like` : `${count} likes`;
-            likeButton.style.color = "red"; // Change color when liked
-        });
-    });
-
-    // Handle comment box toggle for all posts
-    document.querySelectorAll(".Postedicon-container ion-icon[name='chatbubble']").forEach((commentIcon, index) => {
-        commentIcon.addEventListener("click", function () {
-            const commentBox = document.querySelectorAll(".Comment-box")[index];
-            commentBox.classList.toggle("show");
-        });
-    });
-});
-
-// Function to show the pop-up
-function showPopup(message, type) {
-    const modal = document.getElementById("popupModal");
-    const popupMessage = document.getElementById("popupMessage");
-    const overlay = document.getElementById("overlay");
-    const okButton = modal.querySelector("button");
-
-    popupMessage.textContent = message;
-    modal.classList.remove("success", "error");
-    okButton.classList.remove("non-toxic", "toxic");
-
-    modal.classList.add(type);
-    modal.classList.add("show");
-
-    if (type === "error") {
-        okButton.classList.add("toxic");
-    } else if (type === "success") {
-        okButton.classList.add("non-toxic");
-    }
-
-    modal.style.display = "block";
-    overlay.style.display = "block";
-
-    okButton.addEventListener("click", function () {
-        modal.style.display = "none";
-        overlay.style.display = "none";
-    });
-
-    window.onclick = function (event) {
-        if (event.target === modal) {
-            modal.style.display = "none";
-            overlay.style.display = "none";
-        }
-    };
-}
-function displayComment(commentText, formElement) {
-    let postContainer = formElement.closest(".Postedphotoicon"); // Find the closest post container
-    
-
-    if (!postContainer) {
-        console.error("Error: Could not find .Postedphotoicon for the comment form.");
-        showPopup("Error: Could not find the correct post container.", "error");
-        return; // Stop execution to prevent further errors
-    }
-
-    let commentsList = postContainer.querySelector(".comments-list");
-
-    if (!commentsList) {
-        console.error("Error: Could not find .comments-list within the post.");
-        showPopup("Error: Comment section not found.", "error");
-        return;
-    }
-
-    const commentElement = document.createElement("div");
-    commentElement.classList.add("comment-item");
-    commentElement.textContent = commentText;
-    commentsList.appendChild(commentElement);
-}
-
-
-</script>
+    <!-- Popup Modal -->
     <div id="overlay" class="overlay"></div>
 
-    </body>
+    <div id="popupModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="popup-symbol">
+                <ion-icon name="checkmark-circle"></ion-icon>
+            </div>
+            <h2 id="popupTitle">Message</h2>
+            <p id="popupMessage"></p>
+            <button type="button" id="popupOk">Got it</button>
+        </div>
+    </div>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Handle comment submission for all forms
+        document.querySelectorAll(".Comment-box form").forEach(form => {
+            form.addEventListener("submit", async function (event) {
+                event.preventDefault();
+
+                const commentInput = this.querySelector("input[name='comment']");
+                const commentText = commentInput.value;
+                const predictionResult = this.parentElement.querySelector("#predictionResult");
+
+                try {
+                    const response = await fetch('/predict', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ text: commentText })
+                    });
+
+                    const data = await response.json();
+
+                    if (data.status === 'error') {
+                        showPopup(data.message, "error");
+                    } else if (data.status === 'success') {
+                        displayComment(commentText, this);
+                        showPopup(data.message, "success");
+                        commentInput.value = "";
+                    }
+                } catch (error) {
+                    showPopup(`Error: ${error.message}`, "error");
+                }
+            });
+        });
+
+        // Handle like buttons for all posts
+        document.querySelectorAll(".Postedphotoicon").forEach(post => {
+            const likeButton = post.querySelector("ion-icon[name='heart']");
+            const likeCount = post.querySelector("span[id='likeCount']");
+            let count = 0;
+
+            likeButton.addEventListener("click", function () {
+                count++;
+                likeCount.textContent = count === 1 ? `${count} like` : `${count} likes`;
+                likeButton.style.color = "#e34d83";
+            });
+        });
+
+        // Handle comment box toggle for all posts
+        document.querySelectorAll(".Postedicon-container ion-icon[name='chatbubble-outline']").forEach((commentIcon, index) => {
+            commentIcon.addEventListener("click", function () {
+                const commentBox = document.querySelectorAll(".Comment-box")[index];
+                commentBox.classList.toggle("show");
+            });
+        });
+
+        // Close popup
+        const modal = document.getElementById("popupModal");
+        const overlay = document.getElementById("overlay");
+        const closeButton = modal.querySelector(".close");
+        const okButton = modal.querySelector("button");
+
+        function closePopup() {
+            modal.classList.remove("show");
+            overlay.classList.remove("show");
+        }
+
+        closeButton.addEventListener("click", closePopup);
+        okButton.addEventListener("click", closePopup);
+        overlay.addEventListener("click", closePopup);
+    });
+
+    // Function to show the pop-up
+    function showPopup(message, type) {
+        const modal = document.getElementById("popupModal");
+        const popupMessage = document.getElementById("popupMessage");
+        const popupTitle = document.getElementById("popupTitle");
+        const okButton = modal.querySelector("button");
+
+        popupMessage.textContent = message;
+        modal.classList.remove("success", "error");
+        okButton.classList.remove("non-toxic", "toxic");
+
+        modal.classList.add(type);
+
+        if (type === "error") {
+            popupTitle.textContent = "Please be mindful";
+            okButton.classList.add("toxic");
+        } else if (type === "success") {
+            popupTitle.textContent = "Comment checked";
+            okButton.classList.add("non-toxic");
+        }
+
+        modal.classList.add("show");
+        document.getElementById("overlay").classList.add("show");
+    }
+
+    function displayComment(commentText, formElement) {
+        let postContainer = formElement.closest(".Postedphotoicon");
+
+        if (!postContainer) {
+            console.error("Error: Could not find .Postedphotoicon for the comment form.");
+            showPopup("Error: Could not find the correct post container.", "error");
+            return;
+        }
+
+        let commentsList = postContainer.querySelector(".comments-list");
+
+        if (!commentsList) {
+            console.error("Error: Could not find .comments-list within the post.");
+            showPopup("Error: Comment section not found.", "error");
+            return;
+        }
+
+        const commentElement = document.createElement("div");
+        commentElement.classList.add("comment-item");
+        commentElement.textContent = commentText;
+        commentsList.appendChild(commentElement);
+    }
+    </script>
+
+</body>
 </html>
