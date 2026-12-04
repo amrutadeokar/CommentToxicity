@@ -8,7 +8,7 @@ from flask_cors import CORS
 from flask import session, redirect, url_for 
 
 
-app = Flask(__name__, static_folder='Website/static', template_folder='Website/templates')
+app = Flask(__name__, static_folder='frontend/static', template_folder='frontend/templates')
 
 app.secret_key = 'your_secret_key'  
 
@@ -22,7 +22,7 @@ vectorizer = TextVectorization(max_tokens=MAX_FEATURES,
                                output_sequence_length=MAX_SEQUENCE_LENGTH,
                                output_mode='int')
 
-df = pd.read_csv('Toxicity/train.csv')
+df = pd.read_csv('Toxicity/train.csv.zip', compression='zip')
 x = df['comment_text']
 vectorizer.adapt(x.values)
 
