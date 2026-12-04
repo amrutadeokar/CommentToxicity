@@ -446,3 +446,108 @@ button:hover {
         font-size: 29px;
     }
 }
+
+/* =========================
+   CLARUS FOOTER
+========================= */
+
+.site-footer {
+    position: relative;
+    width: 100%;
+    padding: 28px 7% 15px;
+    background: #251b35;
+    color: #ffffff;
+    margin-top: 30px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+.footer-brand h2 {
+    color: #c9a8f5;
+    font-family: 'Sriracha', cursive;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.footer-brand p {
+    color: #c9c1d3;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #e5ddec;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #c9a8f5;
+}
+
+.footer-social {
+    display: flex;
+    gap: 17px;
+}
+
+.footer-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #403052;
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: #7656a8;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    border-top: 1px solid #493b58;
+    padding-top: 13px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #b9afc5;
+    font-size: 11px;
+}
+
+@media (max-width: 600px) {
+    .site-footer {
+        padding: 25px 20px 15px;
+        margin-top: 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .footer-links {
+        justify-content: center;
+        gap: 18px;
+    }
+}
