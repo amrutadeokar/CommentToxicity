@@ -698,13 +698,6 @@ body {
         margin-bottom: 17px;
     }
 
-    .post-image {
-        height: 260px;
-    }
-
-.post-image img {
-    object-fit: contain;
-}
 
     .post-header {
         padding: 12px;
@@ -726,15 +719,6 @@ body {
 /* SMALL MOBILE */
 
 @media (max-width: 380px) {
-    .post-image {
-        height: 220px;
-        max-height: 220px;
-    }
-
-    .post-image img {
-        max-height: 220px;
-    }
-
     .icon-container span {
         display: none;
     }
