@@ -253,31 +253,24 @@ body {
 }
 
 /* POST IMAGE - IMPORTANT SIZE CONTROL */
-
 .post-image {
     width: 100%;
-    height: 340px;
-    max-height: 340px;
+    height: auto;
+    max-height: none;
     overflow: hidden;
-    background: #f0edf3;
-}
-
-.post-image {
-    width: 100%;
-    height: 340px;
     background: #f5f3f7;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
 }
 
 .post-image img {
+    display: block;
     width: 100%;
-    height: 100%;
+    height: auto;
+    max-height: none;
     object-fit: contain;
     object-position: center;
 }
+
+
 
 /* POST ACTIONS */
 
@@ -749,25 +742,4 @@ body {
     .feed-heading h1 {
         font-size: 19px;
     }
-}
-
-/* FINAL IMAGE FIX */
-.post-image {
-    width: 100%;
-    height: auto;
-    max-height: none;
-    display: block;
-}
-
-.post-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: none;
-}
-
-.post-image img {
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: top;
 }
