@@ -447,91 +447,66 @@ button:hover {
     }
 }
 
-/* =========================
-   CLARUS FOOTER
-========================= */
+/* CLARUS Minimal Footer */
 
 .site-footer {
-    position: relative;
     width: 100%;
-    padding: 28px 7% 15px;
-    background: #251b35;
-    color: #ffffff;
-    margin-top: 30px;
+    padding: 24px 20px 18px;
+    margin-top: 0;
+    background: transparent;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
 }
 
-.footer-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding-bottom: 20px;
-}
-
-.footer-brand h2 {
-    color: #c9a8f5;
+.footer-brand span {
+    color: #7656a8;
     font-family: 'Sriracha', cursive;
-    font-size: 25px;
+    font-size: 23px;
+    font-weight: bold;
     letter-spacing: 2px;
 }
 
 .footer-brand p {
-    color: #c9c1d3;
+    color: #777184;
     font-size: 12px;
-    margin-top: 3px;
+    margin-top: 2px;
 }
 
 .footer-links {
     display: flex;
-    gap: 25px;
-    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    margin: 13px 0;
 }
 
 .footer-links a {
-    color: #e5ddec;
+    color: #665580;
     font-size: 12px;
     text-decoration: none;
-    transition: 0.3s;
+    transition: color 0.2s ease;
 }
 
 .footer-links a:hover {
-    color: #c9a8f5;
+    color: #7656a8;
 }
 
-.footer-social {
-    display: flex;
-    gap: 17px;
+.footer-links span {
+    color: #b9a9ce;
+    font-size: 12px;
 }
 
-.footer-social a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    background: #403052;
-    color: #ffffff;
-    font-size: 18px;
-    text-decoration: none;
-    transition: 0.3s;
+.footer-copyright {
+    padding-top: 12px;
+    border-top: 1px solid #e4dced;
+    color: #9991a3;
+    font-size: 10px;
 }
 
-.footer-social a:hover {
-    background: #7656a8;
-    transform: translateY(-3px);
-}
-
-.footer-bottom {
-    border-top: 1px solid #493b58;
-    padding-top: 13px;
-    text-align: center;
-}
-
-.footer-bottom p {
-    color: #b9afc5;
-    font-size: 11px;
+@media (max-width: 480px) {
+    .site-footer {
+        padding: 20px 12px 15px;
+    }
 }
 
 @media (max-width: 600px) {
