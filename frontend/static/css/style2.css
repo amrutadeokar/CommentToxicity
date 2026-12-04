@@ -750,3 +750,24 @@ body {
         font-size: 19px;
     }
 }
+
+/* FINAL IMAGE FIX */
+.post-image {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    display: block;
+}
+
+.post-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+}
+
+.post-image img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: top;
+}
